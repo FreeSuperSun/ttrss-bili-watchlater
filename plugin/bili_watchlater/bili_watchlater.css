@@ -1,0 +1,7 @@
+.bili-watchlater-buttons { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; vertical-align: middle; }
+.bili-watchlater-item { display: inline-flex; align-items: center; gap: 2px; cursor: pointer; opacity: .85; max-width: 380px; }
+.bili-watchlater-item:hover { opacity: 1; color: #fb7299; }
+.bili-watchlater-icon { font-size: 18px !important; }
+.bili-watchlater-label { font-size: 11px; line-height: 1.2; max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bili-watchlater-item.bili-watchlater-busy { opacity: .4; }
+.bili-watchlater-item.bili-watchlater-done { color: #fb7299; opacity: 1; }
